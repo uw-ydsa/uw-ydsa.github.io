@@ -4,24 +4,80 @@ body {
     background-repeat: no-repeat; 
    background-size: cover;
    background-position: top center;
-   font-family: Arial, Helvetica, sans-serif;
+   font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
 }
+
+a {
+color: #f74444;
+}
+
+
 h1 {
     color: #f74444;
     font-size: 50pt;
     margin: 0;
     padding-bottom: 5%;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
 
 }
 h2 {
     color: #f74444;
-    font-size: 30pt;
+    font-size: 40pt;
     margin: 0;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
  
 
 }
+
+h3 {
+    color: #f74444;
+    background-color: rgba(0, 0, 0, 0.662);
+    border-radius: 10px;
+    border-color:  rgba(0, 0, 0, 0.662);
+    font-size: 30pt;
+
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+    
+
+}
+
+ul {
+    color: #ffffff;
+    background-color: rgba(0, 0, 0, 0.689);
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.689);
+    font-size: 16pt;
+
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding-bottom: 20px;
+    padding-top: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+li ul {
+    color: #ffffff;
+    background-color: rgba(0, 0, 0, 0);
+    border-radius: 10px;
+    border-color:  rgba(0, 0, 0, 0);
+    font-size: 16pt;
+
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+
+ul ul {
+    color: #ffffff;
+    background-color: rgba(0, 0, 0, 0);
+    border-radius: 10px;
+    border-color:  rgba(0, 0, 0, 0);
+    font-size: 16pt;
+
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+
+
 p {
     color: #f74444;
 }
@@ -41,11 +97,10 @@ p {
     border-color: black;
     background-color:  beige;
     color: rgb(0, 0, 0);
-    font-family: "Sofia", sans-serif;
     border: solid black;
 
     font-size: large;
-
+font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
 #l2 {
     /* position: absolute; */
@@ -60,9 +115,9 @@ p {
     background-color: #f74444;
     color: black;
     border: solid black;
-    font-family: "Sofia", sans-serif;
 
     font-size: large;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
 #l3 {
     /* position: absolute; */
@@ -77,9 +132,9 @@ p {
     background-color: beige;
     color: rgb(0, 0, 0);
     border: solid black;
-    font-family: "Sofia", sans-serif;
 
     font-size: large;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
 #l4 {
     /* position: absolute; */
@@ -93,10 +148,10 @@ p {
     border-color: black;
     background-color: #f74444;
     color: rgb(0, 0, 0);
-    font-family: "Sofia", sans-serif;
     border: solid black;
 
     font-size: large;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
 
 #l5 {
@@ -111,10 +166,10 @@ p {
     border-color: black;
     background-color: beige;
     color: black;
-    font-family: "Sofia", sans-serif;
     border: solid black;
 
     font-size: large;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
 
 
@@ -134,7 +189,7 @@ p {
     border: solid beige;
 }
 #l4:hover{
-    color: #f74444
+    color: #f74444;
     background-color: black;
     border: solid #f74444;
 }
